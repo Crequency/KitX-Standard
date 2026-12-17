@@ -1,5 +1,0 @@
-﻿# CSharp Contract
-
-
-
-
